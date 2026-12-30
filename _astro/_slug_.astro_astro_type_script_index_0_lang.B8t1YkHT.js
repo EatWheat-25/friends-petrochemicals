@@ -1,1 +1,0 @@
-import{r as s,w as n,o as r}from"./quote.74BhQRF-.js";const a=document.querySelector("[data-add]"),d=document.querySelector("[data-after]"),e=a.dataset.add,o=()=>{const t=e in s();a.setAttribute("aria-pressed",String(t)),d.classList.toggle("on",t)};a.addEventListener("click",()=>{const t=s();e in t?delete t[e]:t[e]=2,n(t)});r(o);addEventListener("pageshow",o);o();
